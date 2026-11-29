@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git -C /Users/rahul/Projects/pipy add .gitignore .python-version README.md docs/ main.py pyproject.toml)",
+      "Bash(git -C /Users/rahul/Projects/pipy commit -m \"$\\(cat <<''EOF''\nInitial project setup with architecture docs\n\n- pyproject.toml with Python 3.14 target\n- Architecture docs: pipy-architecture.md \\(detailed pi-mono mapping\\) and\n  phased-arch.md \\(consolidated design decisions from pi-mono analysis,\n  pydantic-ai review, and design interviews\\)\n- Placeholder main.py\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git -C /Users/rahul/Projects/pipy status)",
+      "Bash(git -C /Users/rahul/Projects/pipy push -u origin main)"
+    ]
+  }
+}
